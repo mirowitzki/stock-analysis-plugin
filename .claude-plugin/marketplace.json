@@ -1,0 +1,24 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "mirowitzki-stock-analysis",
+  "description": "Miro Sun 的个股估值与多 agent 分析插件市场",
+  "owner": {
+    "name": "Miro Sun",
+    "email": "sunclothe@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "mirowitzki-stock-analysis",
+      "displayName": "个股估值与多 agent 分析工具",
+      "description": "个股估值与多 agent 分析工具",
+      "author": {
+        "name": "Miro Sun",
+        "email": "sunclothe@gmail.com"
+      },
+      "version": "0.1.0",
+      "category": "research",
+      "keywords": ["stock", "valuation", "investing", "research", "个股分析", "估值", "multi-agent"],
+      "source": "./plugins/mirowitzki-stock-analysis"
+    }
+  ]
+}

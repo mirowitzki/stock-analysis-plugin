@@ -1,0 +1,12 @@
+{
+  "name": "mirowitzki-stock-analysis",
+  "displayName": "个股估值与多 agent 分析工具",
+  "version": "0.1.0",
+  "description": "个股估值与多 agent 分析工具——一套「人主导、工具辅助」的个股深度价值分析方法论，配五道独立对抗式质检 agent（防幻觉 / 防成见 / 防写水 / 防浅析 / 红队攻击结论）+ 交互器维护 agent。安装即获得一个入口技能 stock-analysis 和 6 个可调用子代理。",
+  "author": {
+    "name": "Miro Sun",
+    "email": "sunclothe@gmail.com"
+  },
+  "license": "MIT",
+  "keywords": ["stock", "valuation", "investing", "research", "equity", "个股分析", "估值", "multi-agent", "投研"]
+}
