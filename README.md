@@ -25,13 +25,13 @@
 ## 安装
 
 ```
-/plugin marketplace add <你的-github-用户名>/mirowitzki-stock-analysis
+/plugin marketplace add mirowitzki/stock-analysis-plugin
 /plugin install mirowitzki-stock-analysis
 ```
 
 安装后：入口技能在你提到个股分析时自动触发，也可手动 `/mirowitzki-stock-analysis:stock-analysis`；六个 agent 出现在 `/agents` 里、并可被 Claude 按需调用。无需重启。
 
-> 把 `<你的-github-用户名>` 换成你把这个仓库推上去后的 GitHub `owner/repo`。本仓库的 `marketplace.json` 用相对路径指向插件，所以无论仓库地址是什么都能装。
+> 仓库托管在 `mirowitzki/stock-analysis-plugin`。`marketplace.json` 用相对路径指向插件，所以仓库叫什么名字都能装；`/plugin install` 后面跟的是插件名 `mirowitzki-stock-analysis`（和仓库名不同，属正常）。
 
 ## 仓库结构
 
@@ -71,7 +71,7 @@ mirowitzki-stock-analysis/
 
 本插件提供的是**方法论 + 多 agent 质检框架**——可移植、装完即用，能作为任何个股报告的分析框架与质检员。
 
-它**不含**完整的取数/算数/出 PDF/出交互器的 Python 执行管线（fetch / compute_metrics / valuation / render_explorer 等），那套依赖 akshare（A 股）/ SEC（美股）和固定的数据目录布局，属于配套仓库 [ms-stock-tool](https://github.com/<你的-github-用户名>/ms-stock-tool)。skills 与 agents 在引用到那套脚本时都标了"若使用配套取数管线"，没有它也能独立把这套思路与质检用起来。
+它**不含**完整的取数/算数/出 PDF/出交互器的 Python 执行管线（fetch / compute_metrics / valuation / render_explorer 等），那套依赖 akshare（A 股）/ SEC（美股）和固定的数据目录布局，属于配套仓库 ms-stock-tool（暂未公开）。skills 与 agents 在引用到那套脚本时都标了"若使用配套取数管线"，没有它也能独立把这套思路与质检用起来。
 
 产业链研究（industry-chain）是另一套独立工作流，不在本个股分析插件内。
 

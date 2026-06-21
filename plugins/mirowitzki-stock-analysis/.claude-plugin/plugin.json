@@ -7,6 +7,8 @@
     "name": "Miro Sun",
     "email": "sunclothe@gmail.com"
   },
+  "homepage": "https://github.com/mirowitzki/stock-analysis-plugin",
+  "repository": "https://github.com/mirowitzki/stock-analysis-plugin",
   "license": "MIT",
   "keywords": ["stock", "valuation", "investing", "research", "equity", "个股分析", "估值", "multi-agent", "投研"]
 }
